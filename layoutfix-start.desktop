@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LayoutFix — запуск
+Comment=Запустить демон автопереключения раскладки
+Exec=python3 /home/user/.local/share/layoutfix/layoutfix.py
+TryExec=python3
+Icon=input-keyboard
+Terminal=false
+Categories=Utility;
